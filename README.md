@@ -1,4 +1,4 @@
-# gnustep_core_apps
+# gnustep-core-apps
 This module installs the core apps of the Agnostep Desktop
 
 > [!CAUTION]
