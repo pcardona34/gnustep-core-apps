@@ -2,7 +2,7 @@
 This module installs the core apps of the Agnostep Desktop
 
 > [!CAUTION]
-> Do not try to use out of [agnostep-apps-manager](../../../agnostep-apps-manager).
+> Do not try to use out of [Agnostep Desktop Wizard](../../../agnostep-desktop).
 
 ## Framework
 
